@@ -4,9 +4,6 @@
 }
 
 body {
-  /* background: url("./assets/backgroundbody.png") center center / cover fixed
-    no-repeat; */
-
   background-image: url("./assets/backgroundimage.png");
 
   background-repeat: no-repeat;
