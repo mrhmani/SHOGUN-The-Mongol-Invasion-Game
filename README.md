@@ -41,7 +41,7 @@ I created an wireframe to visualise how the game would work, which screens would
 
 The wireframe included the Start Screen, How to Play Screen, Game Screen and Game Over Screen. I also apped out the basic gamplay process, player controls and the connections between those screens. 
 
-This planning stage helped me understand the structure and the flow of the game before moving on to deveopment. After this I scheduled meeting with my teacher of the course and received positive feedback that this plan and wireframe are ready for development.
+This planning stage helped me understand the structure and the flow of the game before moving on to deveopment. After this I scheduled meeting with my teacher of the course and received positive feedback that this plan and wireframe are ready for development. You can find this file in the `Documentation` folder. 
 
 
 ## Game Mechanics 
@@ -207,8 +207,6 @@ I was responsible for implementing and integrating the game's functionality, inc
 
 A special thank you to **[Daniel Skonetzky](https://github.com/ykztenoks)**, my instructor at Ironhack, for his guidance, feedback and support throughout Module 1.
 
-I would also like to thank my fellow students **[[REDACTED]](https://[REDACTED])** and **[[REDACTED]](https://[REDACTED])** for sharing their knowledge, providing feedback and helping each other overcome challenges during the project.
-
-Finally, thank you to **[Ironhack](https://www.ironhack.com/nl-en)** for providing the opportunity to learn, experiment and turn what I learned into my first JavaScript game!  
+And thank to **[Ironhack](https://www.ironhack.com/nl-en)** for providing the opportunity to learn, experiment and turn what I learned into my first JavaScript game!  
 
 "Play the game and be the samurai who saves the shogun from the Mongol invasion. SAVE JAPAN!"🇯🇵
