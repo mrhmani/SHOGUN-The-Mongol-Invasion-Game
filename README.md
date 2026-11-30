@@ -1,11 +1,10 @@
-<<<<<<< HEAD
 # SHOGUN: The Mongol Invasion
 
 **Become the last hope of Japan. Run, jump and survive!**
 
 🎮 **[PLAY THE GAME](https://mrhmani.github.io/SHOGUN-The-Mongol-Invasion-Game/)**
 
-![SHOGUN: The Mongol Invasion](./assets/cityinjapan.jpg) 
+![SHOGUN: The Mongol Invasion Game](./assets/cityinjapan.jpg) 
 
 ## Description
 
@@ -84,8 +83,6 @@ Explain how you used JavaScript to build the game:
 
 
 ## Challenges
-
-*Challenges* 
 
 **Understanding the Game Structure and Connections**
 One of the challenges was understanding how the different parts of the game were connected, particularly the Start Screen, Game, Player and Enemy. The methods and their execution order affected how the player and enemies were created and how the game started.
@@ -199,14 +196,6 @@ A special thank you to **[Daniel Skonetzky](https://github.com/ykztenoks)**, my 
 
 I would also like to thank my fellow students **[[REDACTED]](https://[REDACTED])** and **[[REDACTED]](https://[REDACTED])** for sharing their knowledge, providing feedback and helping each other overcome challenges during the project.
 
-Finally, thank you to Ironhack for providing the opportunity to learn, experiment and turn what I learned into my first JavaScript game!  
+Finally, thank you to **[Ironhack](https://www.ironhack.com/nl-en)** for providing the opportunity to learn, experiment and turn what I learned into my first JavaScript game!  
 
-
-
-"Play the game and be the samurai who saves the shogun from the Mongol invasion. SAVE JAPAN!"
-
-
-
-=======
-# SHOGUN-The-Mongol-Invasion-Game
->>>>>>> bfef27ba675958ee4c28b4e8b413b28908c5c9cf
+"Play the game and be the samurai who saves the shogun from the Mongol invasion. SAVE JAPAN!"🇯🇵
