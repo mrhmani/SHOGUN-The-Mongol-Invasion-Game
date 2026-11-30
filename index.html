@@ -16,6 +16,7 @@
   </head>
   <body>
     <div class="start-screen">
+      <button class="music-btn" id="start-music-btn" type="button">🔊</button>
       <h1>SHOGUN: The Mongol Invasion</h1>
       <div class="subtitle">
         <p>
@@ -44,6 +45,7 @@
         <button class="back-btn">Back</button>
       </div>
       <div class="game-screen screen">
+        <button class="music-btn" id="game-music-btn" type="button">🔊</button>
         <div class="city-slider">
           <img src="./assets/game-screenimage.png" />
           <img src="./assets/game-screenimage.png" />
@@ -65,6 +67,9 @@
         </div>
       </div>
     </div>
+    <audio id="start-music" loop></audio>
+
+    <audio id="game-music" loop></audio>
 
     <script src="./js/player.js"></script>
     <script src="./js/game.js"></script>
