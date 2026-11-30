@@ -15,8 +15,19 @@ const gameMusicBtn = document.querySelector("#game-music-btn");
 const startMusic = document.querySelector("#start-music");
 const gameMusic = document.querySelector("#game-music");
 
-startMusicBtn.addEventListener("click", () => {
-  startMusic.play();
+let isStartMusicPlaying = false;
+
+startMusicBtn.addEventListener("click", () => {  
+  if (isStartMusicPlaying === false) {
+    startMusic.play(); 
+    isStartMusicPlaying = true; 
+    startMusicBtn.textContent = "🔊";
+  } else {
+    startMusic.pause(); 
+    isStartMusicPlaying = true; 
+    startMusicBtn.textContent = "🔇";
+  }
+
 });
 
 startButton.addEventListener("click", () => {
@@ -57,7 +68,7 @@ window.addEventListener("load", () => {
 
   document.addEventListener("keydown", (e) => {
     if (game !== undefined) {
-      if (e.key === " ") {
+      if (e.key === " ") { 
         if (game.player.isJumping === false) {
           game.player.jump();
         }
@@ -71,3 +82,4 @@ window.addEventListener("load", () => {
     }
   });
 });
+
