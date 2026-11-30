@@ -7,8 +7,8 @@ const howtoplayScreen = document.querySelector(".howtoplay-screen");
 const howtoplayButton = document.querySelector(".howtoplay-btn");
 const gameContainer = document.querySelector(".game-container");
 
-const yesButton = document.querySelector(".yes-btn"); 
-const backButton = document.querySelector(".back-btn"); 
+const yesButton = document.querySelector(".yes-btn");
+const backButton = document.querySelector(".back-btn");
 
 const startMusicBtn = document.querySelector("#start-music-btn");
 const gameMusicBtn = document.querySelector("#game-music-btn");
@@ -17,17 +17,30 @@ const gameMusic = document.querySelector("#game-music");
 
 let isStartMusicPlaying = false;
 
-startMusicBtn.addEventListener("click", () => {  
+startMusicBtn.addEventListener("click", () => {
   if (isStartMusicPlaying === false) {
-    startMusic.play(); 
-    isStartMusicPlaying = true; 
+    startMusic.play();
+    isStartMusicPlaying = true;
     startMusicBtn.textContent = "🔊";
   } else {
-    startMusic.pause(); 
-    isStartMusicPlaying = true; 
+    startMusic.pause();
+    isStartMusicPlaying = false;
     startMusicBtn.textContent = "🔇";
   }
+});
 
+let isGameMusicPlaying = false;
+
+gameMusicBtn.addEventListener("click", () => {
+  if (isGameMusicPlaying === false) {
+    gameMusic.play();
+    isGameMusicPlaying = true;
+    gameMusicBtn.textContent = "🔊";
+  } else {
+    gameMusic.pause();
+    isGameMusicPlaying = false;
+    gameMusicBtn.textContent = "🔇";
+  }
 });
 
 startButton.addEventListener("click", () => {
@@ -40,7 +53,7 @@ howtoplayButton.addEventListener("click", () => {
   startScreen.style.display = "none";
   howtoplayScreen.style.display = "flex";
   gameContainer.style.display = "flex";
-}); 
+});
 
 backButton.addEventListener("click", () => {
   howtoplayScreen.style.display = "none";
@@ -55,6 +68,10 @@ window.addEventListener("load", () => {
     if (game && game.player) {
       game.player.element.remove();
     }
+    gameMusic.play();
+    isGameMusicPlaying = true;
+    gameMusicBtn.textContent = "🔊";
+
     game = new Game();
     game.startGame();
   });
@@ -62,13 +79,21 @@ window.addEventListener("load", () => {
 
 window.addEventListener("load", () => {
   startButton.addEventListener("click", () => {
+    startMusic.pause();
+    isStartMusicPlaying = false;
+    startMusicBtn.textContent = "🔇";
+
+    gameMusic.play();
+    isGameMusicPlaying = true;
+    gameMusicBtn.textContent = "🔊";
+
     game = new Game();
     game.startGame();
   });
 
   document.addEventListener("keydown", (e) => {
     if (game !== undefined) {
-      if (e.key === " ") { 
+      if (e.key === " ") {
         if (game.player.isJumping === false) {
           game.player.jump();
         }
@@ -82,4 +107,3 @@ window.addEventListener("load", () => {
     }
   });
 });
-

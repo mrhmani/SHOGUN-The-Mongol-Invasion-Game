@@ -2,7 +2,7 @@ class Game {
   constructor() {
     this.gameScreen = document.querySelector(".game-screen");
     this.endScreen = document.querySelector(".end-screen");
-    this.startScreen = document.querySelector(".start-screen"); 
+    this.startScreen = document.querySelector(".start-screen");
     this.howtoplayScreen = document.querySelector(".howtoplay-screen");
     this.hearts = document.querySelectorAll(".heart");
     this.player = null;
@@ -60,7 +60,7 @@ class Game {
       if (this.lives <= 0) {
         clearInterval(this.enemyInterval);
         clearInterval(this.animationInterval);
-        this.hearts.forEach(heart => heart.src = "./assets/heart-full.png")
+        this.hearts.forEach((heart) => (heart.src = "./assets/heart-full.png"));
         this.gameOver();
       }
     }
@@ -71,5 +71,10 @@ class Game {
     this.endScreen.style.display = "flex";
     clearInterval(this.enemyInterval);
     clearInterval(this.animationInterval);
+
+    gameMusic.pause();
+    gameMusic.currentTime = 0;
+    isGameMusicPlaying = false;
+    gameMusicBtn.textContent = "🔇";
   }
 }
