@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SHOGUN: The Mongol Invasion
 
 **Become the last hope of Japan. Run, jump and survive!**
@@ -206,3 +207,6 @@ Finally, thank you to Ironhack for providing the opportunity to learn, experimen
 
 
 
+=======
+# SHOGUN-The-Mongol-Invasion-Game
+>>>>>>> bfef27ba675958ee4c28b4e8b413b28908c5c9cf
