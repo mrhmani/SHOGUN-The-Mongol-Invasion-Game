@@ -2,11 +2,22 @@ const startScreen = document.querySelector(".start-screen");
 const gameScreen = document.querySelector(".game-screen");
 const endScreen = document.querySelector(".end-screen");
 const startButton = document.querySelector(".start-btn");
+
 const howtoplayScreen = document.querySelector(".howtoplay-screen");
 const howtoplayButton = document.querySelector(".howtoplay-btn");
 const gameContainer = document.querySelector(".game-container");
+
 const yesButton = document.querySelector(".yes-btn"); 
-const backButton = document.querySelector(".back-btn");
+const backButton = document.querySelector(".back-btn"); 
+
+const startMusicBtn = document.querySelector("#start-music-btn");
+const gameMusicBtn = document.querySelector("#game-music-btn");
+const startMusic = document.querySelector("#start-music");
+const gameMusic = document.querySelector("#game-music");
+
+startMusicBtn.addEventListener("click", () => {
+  startMusic.play();
+});
 
 startButton.addEventListener("click", () => {
   startScreen.style.display = "none";
