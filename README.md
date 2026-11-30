@@ -29,7 +29,20 @@ Process:
 - You start with **three hearts**. Avoid enemies to keep your lives.
 - When all three hearts are gone, it's GAME OVER! 
 
-Can you defeat the Mongols with this controls? 
+Can you defeat the Mongols with this controls?  
+
+## Game Flow & UI Wireframe 
+
+Before programming the game, I started by planning and designing the game structure using **Excalidraw.** 
+
+I created an wireframe to visualise how the game would work, which screens would be needed and how the player would navigate. 
+
+![SHOGUN: The Mongol Invasion](./assets/gamewireframe.png) 
+
+The wireframe included the Start Screen, How to Play Screen, Game Screen and Game Over Screen. I also apped out the basic gamplay process, player controls and the connections between those screens. 
+
+This planning stage helped me understand the structure and the flow of the game before moving on to deveopment. After this I scheduled meeting with my teacher of the course and received positive feedback that this plan and wireframe are ready for development.
+
 
 ## Game Mechanics 
 
