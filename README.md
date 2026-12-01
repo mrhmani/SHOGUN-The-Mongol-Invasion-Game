@@ -71,6 +71,9 @@ When all three hearts are lost, the game stops its intervals and displays the Ga
 
 After losing all three lives, the player can restart the game by clicking the YES button. A new game instance is created, allowing the player to try again.
 
+After the project was done, I added background music and sound controls to make the gaming experience more fun. 
+The two music files are in the `assets` and are using HTML <audio> elements, while JavaScript's `.play()` and `.pause()` methods control playback. 
+Event listeners handle the music buttons, and boolean variables track whether each soundtrack is playing. The `currentTime` property resets the gameplay music when the game ends. Since browsers restrict autoplay before user interaction, the start-screen music starts when the user clicks the music icon, while the battle music starts when the user clicks `Start Game.` 
 
 ## Implementation 
 
@@ -82,7 +85,6 @@ Explain how you used JavaScript to build the game:
 - **Collision Detection:** Checking whether the player and enemies overlap.
 - **setInterval():** Repeatedly updating game mechanics.
 - **CSS Animations:** Creating the scrolling background and animated visuals.
-
 
 ## Technologies  
 
